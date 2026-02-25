@@ -1,0 +1,15 @@
+# Output / compiled artifacts
+output/
+*.mof
+*.zip
+
+# PowerShell
+*.ps1xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.code-workspace
