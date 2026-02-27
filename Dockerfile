@@ -34,9 +34,6 @@ RUN PSDSC_BASE="/usr/local/share/powershell/Modules/PSDesiredStateConfiguration/
     cp -r "$PSDSC_BASE"/* /etc/opt/omi/conf/dsc/configuration/BaseRegistration/
 
 WORKDIR /workspace
-COPY examples/ ./examples/
-COPY scripts/ ./scripts/
-COPY docs/ ./docs/
 COPY README.md .
 
 CMD ["pwsh"]
